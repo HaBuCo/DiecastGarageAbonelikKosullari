@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DieCast Garage | Abonelik Şartları / Subscription Terms</title>
+  <meta name="description" content="DieCast Garage Premium için Abonelik Şartları (Subscription Terms).">
+  <style>
+    :root{
+      --bg: #ffffff;
+      --fg: #0f172a; /* slate-900 */
+      --muted:#475569; /* slate-600 */
+      --card:#f8fafc; /* slate-50 */
+      --border:#e2e8f0; /* slate-200 */
+      --accent:#f97316; /* orange-500 */
+      --accent-fg:#ffffff;
+      --code:#0b1020;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --bg:#0b1020;
+        --fg:#e5e7eb;
+        --muted:#94a3b8;
+        --card:#0f162e;
+        --border:#1f2a44;
+        --accent:#fb923c;
+        --accent-fg:#1b233a;
+        --code:#e5e7eb;
+      }
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background:var(--bg);
+      color:var(--fg);
+      line-height:1.65;
+    }
+    .container{ max-width: 960px; margin: 0 auto; padding: 24px; }
+    header{ position:sticky; top:0; z-index:10; background: color-mix(in oklab, var(--bg) 92%, transparent); backdrop-filter: blur(8px); border-bottom:1px solid var(--border); }
+    .header-inner{ max-width:960px; margin:0 auto; padding:12px 24px; display:flex; gap:12px; align-items:center; justify-content:space-between; }
+    .brand{font-weight:700; letter-spacing:.2px}
+    .tag{font-size:.9rem; color:var(--muted)}
+    .lang-switch{ display:flex; gap:8px; background: var(--card); padding:6px; border-radius:999px; border:1px solid var(--border); }
+    .lang-switch button{ border:0; background:transparent; padding:8px 12px; border-radius:999px; cursor:pointer; color:var(--muted); font-weight:600; }
+    .lang-switch button.active{ background:var(--accent); color:var(--accent-fg); }
+    h1{font-size:1.8rem; margin:.6em 0 .2em}
+    h2{font-size:1.35rem; margin:1.6em 0 .4em}
+    h3{font-size:1.1rem; margin:1.2em 0 .3em}
+    p{margin:.6em 0}
+    ul{padding-left:1.2rem}
+    .card{ background:var(--card); border:1px solid var(--border); padding:16px; border-radius:16px; }
+    .meta{color:var(--muted); font-size:.95rem}
+    .notice{ border-left:4px solid var(--accent); padding:12px 14px; background: color-mix(in oklab, var(--card) 85%, transparent); border-radius:8px; margin:1rem 0; }
+    .toc{ display:flex; flex-wrap:wrap; gap:8px; margin:.6rem 0 1.2rem }
+    .toc a{ text-decoration:none; color:var(--fg); border:1px solid var(--border); padding:6px 10px; border-radius:999px; font-size:.92rem; background:var(--card) }
+    a{ color:var(--accent); }
+    code{background: color-mix(in oklab, var(--card) 80%, transparent); padding:.1rem .35rem; border-radius:6px; color:var(--code)}
+    footer{ margin:3rem 0 1rem; color:var(--muted); font-size:.9rem }
+    .hidden{ display:none !important; }
+    @media print{
+      header, .toc, .lang-switch{ display:none !important; }
+      body{ background:#fff; color:#000 }
+      a{text-decoration:underline; color:#000}
+      .card, .notice{ border-color:#ccc; background:#fff }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <div class="brand">DieCast Garage</div>
+        <div class="tag">Abonelik Şartları / Subscription Terms</div>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Dil seçimi / Language">
+        <button id="btn-tr" class="active" role="tab" aria-selected="true" aria-controls="subs-tr">TR</button>
+        <button id="btn-en" role="tab" aria-selected="false" aria-controls="subs-en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Türkçe -->
+    <article id="subs-tr" lang="tr">
+      <h1>Abonelik Şartları</h1>
+      <p class="meta">Son güncelleme: <strong>2025-09-15</strong></p>
+
+      <div class="toc">
+        <a href="#tr-giris">Giriş ve Kabul</a>
+        <a href="#tr-planlar">Abonelik Planları</a>
+        <a href="#tr-odeme">Ödeme ve Yenileme</a>
+        <a href="#tr-iptal">İptal ve İadeler</a>
+        <a href="#tr-deneme">Deneme Süreleri ve Promosyonlar</a>
+        <a href="#tr-sorumluluk">Sorumluluk Reddi</a>
+        <a href="#tr-hukuk">Geçerli Hukuk</a>
+        <a href="#tr-iletisim">İletişim</a>
+        <a href="#tr-iliski">İlgili Belgeler</a>
+      </div>
+
+      <section id="tr-giris" class="card">
+        <h2>Giriş ve Kabul</h2>
+        <p>DieCast Garage Premium aboneliğini satın alarak veya etkinleştirerek bu Abonelik Şartlarını kabul edersiniz. Bu şartlar, <strong>HegionSoft</strong> tarafından sunulan Premium özelliklere erişimin koşullarını açıklar.</p>
+      </section>
+
+      <section id="tr-planlar">
+        <h2>Abonelik Planları</h2>
+        <ul>
+          <li>Premium, <strong>RevenueCat</strong> altyapısı üzerinden <strong>aylık</strong> ve <strong>yıllık</strong> planlarla sunulur.</li>
+          <li>Planlar; sınırsız AI ile araç ekleme, sınırsız koleksiyon/rapor, takas sistemine erişim gibi özellikleri içerebilir. Özellik seti zamanla güncellenebilir.</li>
+          <li>Fiyatlar bölge/para birimine ve platform mağazası kurallarına göre değişebilir.</li>
+        </ul>
+      </section>
+
+      <section id="tr-odeme">
+        <h2>Ödeme ve Yenileme</h2>
+        <ul>
+          <li>Ödemeler Apple App Store veya Google Play üzerinden işlenir. Vergiler ve ücretler ilgili platform politikalarına tabidir.</li>
+          <li>Abonelikler, iptal edilmedikçe <strong>otomatik yenilenir</strong>. Yenileme tarihinde ücret tahsil edilir.</li>
+          <li>Fiyat/plan değişikliklerini yürürlük tarihinden önce makul süreyle bildiririz. Değişiklik sonrası devam eden kullanım, yeni şartları kabul ettiğiniz anlamına gelir.</li>
+          <li>Ödeme altyapısının çalışması, faturalandırma ve makbuzlar platformun sorumluluğundadır; HegionSoft yalnızca uygulama içi erişim sağlar.</li>
+        </ul>
+      </section>
+
+      <section id="tr-iptal">
+        <h2>İptal ve İadeler</h2>
+        <ul>
+          <li>İptal işlemleri cihazınızdaki App Store / Google Play abonelik ayarlarından yapılır (uygulama içinden iptal edemeyebiliriz).</li>
+          <li>İptal, mevcut fatura döneminin sonuna kadar Premium erişiminizin devam etmesini sağlar; kısmi dönem geri ödemesi platform politikalarına tabidir.</li>
+          <li>Deneme süresi/teklifleri suistimal veya uygunsuz kullanım şüphesi hâlinde iptal edilebilir.</li>
+        </ul>
+      </section>
+
+      <section id="tr-deneme" class="card">
+        <h2>Deneme Süreleri ve Promosyonlar</h2>
+        <ul>
+          <li>Deneme süresi, kupon, kampanya ve tanıtım fiyatları dönemsel olarak değişebilir.</li>
+          <li>Deneme sonunda, iptal edilmezse plan otomatik olarak ücretli hâle gelir.</li>
+          <li>Promosyon koşulları ve uygunluk kriterleri duyuruda belirtilir.</li>
+        </ul>
+      </section>
+
+      <section id="tr-sorumluluk">
+        <h2>Sorumluluk Reddi</h2>
+        <p><strong>Ödeme ve altyapı:</strong> Abonelik işlemleri platform mağazaları (Apple App Store / Google Play) tarafından yürütülür. Ödeme hataları, iade/vergilendirme ve makbuz konuları ilgili platformun politikalarına tabidir. HegionSoft yalnızca uygulama içi erişimi yönetir.</p>
+        <p><strong>Takas ve kullanıcı işlemleri:</strong> Uygulama yalnızca kullanıcıların birbirleriyle iletişim kurmasını sağlayan bir platformdur. Takas veya kullanıcılar arası herhangi bir işlemde taraf değiliz. Her türlü anlaşmazlık, alım-satım, takas veya uyuşmazlık tamamen kullanıcıların sorumluluğundadır.</p>
+        <p><strong>Hizmet değişiklikleri:</strong> Premium özellikleri ve erişim kapsamını makul bildirimle güncelleyebiliriz.</p>
+      </section>
+
+      <section id="tr-hukuk">
+        <h2>Geçerli Hukuk</h2>
+        <p>Bu şartlar Türkiye Cumhuriyeti hukukuna tabidir. Uyuşmazlıklarda İstanbul (Türkiye) mahkemeleri ve icra daireleri yetkilidir.</p>
+      </section>
+
+      <section id="tr-iletisim">
+        <h2>İletişim</h2>
+        <p>Sorularınız için: <a href="mailto:info@hegionsoft.com">info@hegionsoft.com</a></p>
+      </section>
+
+      <section id="tr-iliski" class="notice">
+        <h3>İlgili Belgeler</h3>
+        <ul>
+          <li><a href="./index.html">Gizlilik Politikası</a></li>
+          <li><a href="./terms.html">Kullanım Şartları</a></li>
+        </ul>
+      </section>
+    </article>
+
+    <!-- English -->
+    <article id="subs-en" lang="en" class="hidden" aria-hidden="true">
+      <h1>Subscription Terms</h1>
+      <p class="meta">Last updated: <strong>2025-09-15</strong></p>
+
+      <div class="toc">
+        <a href="#en-intro">Introduction & Acceptance</a>
+        <a href="#en-plans">Subscription Plans</a>
+        <a href="#en-payment">Payment & Renewal</a>
+        <a href="#en-cancel">Cancellation & Refunds</a>
+        <a href="#en-trials">Trials & Promotions</a>
+        <a href="#en-disclaimer">Disclaimer</a>
+        <a href="#en-law">Governing Law</a>
+        <a href="#en-contact">Contact</a>
+        <a href="#en-related">Related Documents</a>
+      </div>
+
+      <section id="en-intro" class="card">
+        <h2>Introduction & Acceptance</h2>
+        <p>By purchasing or activating DieCast Garage Premium, you agree to these Subscription Terms. These Terms are provided by <strong>HegionSoft</strong> and govern access to Premium features.</p>
+      </section>
+
+      <section id="en-plans">
+        <h2>Subscription Plans</h2>
+        <ul>
+          <li>Premium is offered via <strong>RevenueCat</strong> with <strong>monthly</strong> and <strong>yearly</strong> plans.</li>
+          <li>Plans may include features such as unlimited AI item adds, unlimited collections/reports, and access to trading. The feature set may evolve over time.</li>
+          <li>Prices vary by region/currency and by app store rules.</li>
+        </ul>
+      </section>
+
+      <section id="en-payment">
+        <h2>Payment & Renewal</h2>
+        <ul>
+          <li>Payments are processed by Apple App Store or Google Play. Taxes and fees follow the respective store policies.</li>
+          <li>Subscriptions <strong>auto-renew</strong> unless cancelled. Charges occur on the renewal date.</li>
+          <li>We provide reasonable notice before material plan/price changes. Continued use after the effective date constitutes acceptance.</li>
+          <li>Billing infrastructure, receipts, and payment operations are handled by the stores; HegionSoft only manages in-app access.</li>
+        </ul>
+      </section>
+
+      <section id="en-cancel">
+        <h2>Cancellation & Refunds</h2>
+        <ul>
+          <li>Cancel via your device’s App Store / Google Play subscription settings (in-app cancellation may not be available).</li>
+          <li>After cancellation, Premium access remains until the end of the current billing period. Partial refunds are subject to store policies.</li>
+          <li>Trials/offers may be revoked upon suspected abuse or misuse.</li>
+        </ul>
+      </section>
+
+      <section id="en-trials" class="card">
+        <h2>Trials & Promotions</h2>
+        <ul>
+          <li>Trial periods, coupons, campaigns, and promo pricing may change from time to time.</li>
+          <li>At the end of a trial, the plan becomes paid automatically unless cancelled.</li>
+          <li>Eligibility and terms are stated in the respective offer.</li>
+        </ul>
+      </section>
+
+      <section id="en-disclaimer">
+        <h2>Disclaimer</h2>
+        <p><strong>Payments & infrastructure:</strong> Subscription transactions are handled by the app stores (Apple App Store / Google Play). Errors, refunds/taxation, and receipts are subject to store policies. HegionSoft manages in-app access only.</p>
+        <p><strong>Trades & user transactions:</strong> The App acts only as a platform enabling user-to-user interactions. We are not a party to any exchange or transaction. All disputes or issues are solely the responsibility of the users involved.</p>
+        <p><strong>Service changes:</strong> We may update Premium features and access scope with reasonable notice.</p>
+      </section>
+
+      <section id="en-law">
+        <h2>Governing Law</h2>
+        <p>These Terms are governed by the laws of the Republic of Turkey. Courts of Istanbul, Turkey, have exclusive jurisdiction.</p>
+      </section>
+
+      <section id="en-contact">
+        <h2>Contact</h2>
+        <p>Questions: <a href="mailto:info@hegionsoft.com">info@hegionsoft.com</a></p>
+      </section>
+
+      <section id="en-related" class="notice">
+        <h3>Related Documents</h3>
+        <ul>
+          <li><a href="./index.html">Privacy Policy</a></li>
+          <li><a href="./terms.html">Terms of Service</a></li>
+        </ul>
+      </section>
+    </article>
+
+    <footer>
+      © <span id="year"></span> DieCast Garage — Bu sayfa bilgilendirme amaçlıdır.
+    </footer>
+  </main>
+
+  <script>
+    (function(){
+      const btnTR = document.getElementById('btn-tr');
+      const btnEN = document.getElementById('btn-en');
+      const tr = document.getElementById('subs-tr');
+      const en = document.getElementById('subs-en');
+
+      function setLang(lang){
+        const isTR = lang === 'tr';
+        tr.classList.toggle('hidden', !isTR);
+        tr.setAttribute('aria-hidden', String(!isTR));
+        en.classList.toggle('hidden', isTR);
+        en.setAttribute('aria-hidden', String(isTR));
+        btnTR.classList.toggle('active', isTR);
+        btnTR.setAttribute('aria-selected', String(isTR));
+        btnEN.classList.toggle('active', !isTR);
+        btnEN.setAttribute('aria-selected', String(!isTR));
+        document.documentElement.lang = isTR ? 'tr' : 'en';
+        try{ localStorage.setItem('subs_lang', lang); }catch(e){}
+      }
+
+      btnTR.addEventListener('click', () => setLang('tr'));
+      btnEN.addEventListener('click', () => setLang('en'));
+
+      // restore preference
+      let pref = 'tr';
+      try{ pref = localStorage.getItem('subs_lang') || 'tr'; }catch(e){}
+      setLang(pref);
+
+      // footer year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
